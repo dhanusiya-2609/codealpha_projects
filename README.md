@@ -292,9 +292,7 @@ Data Science/
 │   ├── sales_actual_vs_predicted.png     # Output chart
 │   └── sales_feature_importance.png      # Output chart
 │
-├── generate_synced_video.py              # Narrated video generator
-├── slides.py                             # Slide builder module
-├── codealpha_presentation_final.mp4      # ✅ Final presentation video (~4 min)
+├── codealpha_presentation_final.mp4      # Final presentation video (~4 min)
 ├── tasks.pdf                             # Original task sheet
 └── README.md                             # This file
 ```
@@ -348,7 +346,7 @@ python3 generate_synced_video.py
 | `imageio` + `imageio-ffmpeg` | ≥ 2.3 | Video frame rendering |
 | `gtts` | ≥ 2.3 | Google Text-to-Speech narration |
 
-> ✅ **No TensorFlow, PyTorch, or heavy deep-learning frameworks used.**
+> **No TensorFlow, PyTorch, or heavy deep-learning frameworks used.**
 
 ---
 
@@ -366,23 +364,6 @@ The video covers:
 - Project summary and conclusion
 
 ---
-
-## 👤 Author
-
-**CodeAlpha Data Science Intern**
-
-[![CodeAlpha](https://img.shields.io/badge/Internship-CodeAlpha-blue?style=for-the-badge)](https://www.codealpha.tech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Share_Post-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
-
-> 📌 Repository naming convention as per CodeAlpha guidelines:  
-> `CodeAlpha_IrisFlowerClassification`  
-> `CodeAlpha_UnemploymentAnalysis`  
-> `CodeAlpha_CarPricePrediction`  
-> `CodeAlpha_SalesPrediction`
-
----
-
 ## 📜 License
 
 This project is licensed under the **MIT License** — feel free to use, modify, and distribute.
@@ -391,8 +372,6 @@ This project is licensed under the **MIT License** — feel free to use, modify,
 
 <div align="center">
 
-**Built with ❤️ during the CodeAlpha Data Science Internship**
-
-🌐 [www.codealpha.tech](https://www.codealpha.tech) &nbsp;|&nbsp; 📧 services@codealpha.tech
+**Built with ❤️ during the Internship**
 
 </div>
